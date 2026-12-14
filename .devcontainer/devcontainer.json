@@ -2,7 +2,6 @@
   "name": "IST 270 Final Project \u2014 PostgreSQL + pgAdmin",
   "dockerComposeFile": "compose.yaml",
   "service": "workspace",
-  "workspaceFolder": "/workspaces/starlight",
   "runServices": [
     "workspace",
     "db",

@@ -5,8 +5,10 @@ services:
       dockerfile: .devcontainer/Dockerfile
     command: sleep infinity
     init: true
-    volumes:
-      - ..:/workspaces/starlight:cached
+    # No workspace bind mount here on purpose. Codespaces mounts the repository
+    # at /workspaces/<repo-name> itself and overrides a workspace volume defined
+    # in this file, which left /workspaces/starlight missing and made VS Code
+    # report "Workspace does not exist".
     environment:
       PGHOST: db
       PGPORT: "5432"
