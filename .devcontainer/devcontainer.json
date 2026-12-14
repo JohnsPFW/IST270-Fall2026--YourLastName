@@ -20,6 +20,13 @@
       "protocol": "http"
     }
   },
+  "remoteEnv": {
+    "PGHOST": "db",
+    "PGPORT": "5432",
+    "PGDATABASE": "starlight",
+    "PGUSER": "postgres",
+    "PGPASSWORD": "postgres"
+  },
   "postCreateCommand": "bash .devcontainer/setup.sh",
   "postStartCommand": "bash scripts/check-environment.sh",
   "customizations": {
