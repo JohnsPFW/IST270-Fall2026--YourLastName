@@ -11,7 +11,7 @@
   "shutdownAction": "stopCompose",
   "remoteUser": "vscode",
   "forwardPorts": [
-    "pgadmin:5050"
+    5050
   ],
   "portsAttributes": {
     "5050": {

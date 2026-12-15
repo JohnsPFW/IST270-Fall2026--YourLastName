@@ -7,6 +7,11 @@ services:
     init: true
     volumes:
       - ..:/workspaces/starlight:cached
+    # Share pgAdmin's network namespace so its port 5050 is visible from this
+    # container. Codespaces forwards ports only from the dev container, and it
+    # ignores "service:port" entries in forwardPorts, so without this pgAdmin
+    # never appears in the Ports panel.
+    network_mode: service:pgadmin
     environment:
       PGHOST: db
       PGPORT: "5432"
