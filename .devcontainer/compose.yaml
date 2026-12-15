@@ -42,6 +42,12 @@ services:
 
   pgadmin:
     image: dpage/pgadmin4:9.19
+    # Publish 5050 out of the compose stack. forwardPorts in devcontainer.json
+    # exposes the port on the outer codespace container, so the inner service
+    # has to publish it too; without this the tunnel registered at creation
+    # time is dead and the forwarded URL returns 502.
+    ports:
+      - "5050:5050"
     environment:
       PGADMIN_DEFAULT_EMAIL: student@ist270.edu
       PGADMIN_DEFAULT_PASSWORD: ist270db

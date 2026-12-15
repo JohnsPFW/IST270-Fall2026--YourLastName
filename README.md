@@ -91,6 +91,7 @@ must recreate your work from scratch.
 
 - **Services not ready:** wait a minute, then run `bash scripts/check-environment.sh`.
 - **pgAdmin tab closed:** reopen port 5050 in the Ports panel.
+- **Port 5050 shows a blank page or a 502 error:** the forwarded port was registered before pgAdmin was serving. In the Ports panel, change port 5050 from **Private** to **Public** and back to **Private**, then reload the tab.
 - **Container configuration changed:** run **Codespaces: Rebuild Container** from the command palette.
 - **CSV not found in pgAdmin:** server-side SQL uses `/project-data/locations.csv`
   (and the equivalent path for each other file), not a path on your own computer.
